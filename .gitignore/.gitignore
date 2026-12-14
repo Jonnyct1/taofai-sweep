@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+snapshot.json
+report.md
+sweep.log
